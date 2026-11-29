@@ -9,7 +9,7 @@
   <a href="https://www.youtube.com/@icyunspeakable">
     <img src="https://img.shields.io/badge/YouTube-red?style=for-the-badge&logo=youtube&logoColor=white" alt="Youtube Badge"/>
   </a>
-  <a href="https://x.com/Icyunspeakable">
+  <a href="https://x.com/ItsukiSings">
     <img src="https://img.shields.io/badge/Twitter-blue?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter Badge"/>
   </a>
    <a href="https://www.linkedin.com/in/elijah-brooks-84a79a239/">
